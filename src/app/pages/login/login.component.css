@@ -1,0 +1,30 @@
+
+
+button{
+    background-color: #ebc334;
+}
+
+button:hover{
+    background-color: #f8c405;
+}
+
+input{
+    background-color: #f6f5f1;
+}
+
+input:hover{
+    background-color:#edbc0b7c;
+}
+
+#btn-register{
+    background-color: #f8c806;
+}
+
+.container-fluid{
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+}
+
+.container{
+    border-radius: 1rem;
+}

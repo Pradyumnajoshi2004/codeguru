@@ -1,0 +1,81 @@
+<div class="container-fluid vh-100 p-0 m-0" *ngIf="show">
+        <app-loader />
+    </div>
+<div class="container my-5">
+    <div *ngIf="!show" class="row p-3">
+        <div class="row text-center">
+            <h3>Post A Job</h3>
+        </div>
+        <div class="col-md-12">
+            <form class="row" (submit)="handleSubmit()">
+                <div class="col-lg-4 col-md-6 ">
+                    <input [(ngModel)]="jobPost.role" name="role" class="form-control my-3 " type="text"
+                        placeholder="Enter Job Role">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <input [(ngModel)]="jobPost.companyName" name="companyName" class="form-control my-3" type="text"
+                        placeholder="Enter Company Name ">
+                </div>
+                <div class="col-lg-4 col-md-6 ">
+                    <input [(ngModel)]="jobPost.companyEmail" name="companyEmail" class="form-control my-3" type="email"
+                        placeholder="Enter Company Email ">
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <input [(ngModel)]="jobPost.city" name="city" class="form-control my-3" type="text"
+                        placeholder="Enter Company Location">
+                </div>
+                <div class="col-lg-4 col-md-6 ">
+                    <input [(ngModel)]="jobPost.websiteLink" name="websiteLink" class="form-control my-3" type="text"
+                        placeholder="Enter Company URL">
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <input [(ngModel)]="jobPost.companyNumber" name="companyNumber" class="form-control my-3"
+                        type="number" placeholder="Contact Details">
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <input [(ngModel)]="jobPost.jobType" name="jobType" class="form-control my-3"
+                        type="text" placeholder="Enter Job Type">
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <input [(ngModel)]="jobPost.companyAddress" name="companyAddress" class="form-control my-3"
+                        type="text" placeholder="Enter Company Address">
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <input (change)="onFileSelected($event)" name="photo" class="form-control my-3" type="file"
+                        placeholder="Enter Photo">
+                </div>
+                
+                <div class="col-lg-10 col-md-6 ">
+                    <textarea [(ngModel)]="jobPost.description" name="description" class="form-control my-3"
+                        placeholder="Enter Description For Job"></textarea>
+                </div>
+
+                <div class="d-flex justify-content-center my-5">
+                    <button [disabled]="!jobPost.photo" class="btn" type="submit">Submit</button>
+                    <button (click)="clear()" class="btn mx-5" type="submit">Clear</button>
+                </div>
+            </form>
+        </div>
+
+    </div>
+</div>
+
+
+
+
+<!-- <form (submit)="handleSubmit()">
+            <input [(ngModel)]="jobPost.role" name="role" class="form-control my-3" type="text" placeholder="Enter Job Role">
+            <input [(ngModel)]="jobPost.companyName" name="companyName" class="form-control my-3" type="text" placeholder="Enter Company Name ">
+            <input [(ngModel)]="jobPost.companyAddress" name="companyAddress" class="form-control my-3" type="text" placeholder="Enter Company Address">
+            <input [(ngModel)]="jobPost.companyEmail" name="companyEmail" class="form-control my-3" type="email" placeholder="Enter Company Email ">
+            <input [(ngModel)]="jobPost.city"  name="city" class="form-control my-3" type="text" placeholder="Enter Company Location">
+            <input [(ngModel)]="jobPost.websiteLink"  name="websiteLink" class="form-control my-3" type="text" placeholder="Enter Company URL">
+            <input [(ngModel)]="jobPost.companyNumber"  name="companyNumber" class="form-control my-3" type="number" placeholder="Contact Details">
+            <input (change)="onFileSelected($event)"  name="photo" class="form-control my-3" type="file" placeholder="Enter Photo">
+    
+            <textarea [(ngModel)]="jobPost.description" name="description" class="form-control my-5"  placeholder="Enter Description For Job"></textarea>
+            <div class="d-flex justify-content-center">
+                <button class="btn" type="submit">Submit</button>
+            </div>
+        </form> -->

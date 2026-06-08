@@ -1,0 +1,183 @@
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="/hero.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-content">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="hero-text">
+                                <h1 class="display-4 fw-bold mb-4">Find Your Perfect Tech Job</h1>
+                                <p class="lead mb-4">Connect with top tech companies and find your dream job in the tech industry</p>
+                                <div class="search-box">
+                                    <div class="input-group">
+                                        <form (submit)="toSearch()" class="d-flex justify-content-between">
+                                            <input type="text" [(ngModel)]="value" name="value" class="form-control" placeholder="Search jobs...">
+                                            <button id="hero-btn" type="submit" class="btn">Search</button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Why Choose CodeGuru?</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.pexels.com/photos/3184288/pexels-photo-3184288.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" class="card-img-top" alt="Job Search">
+                        <div class="card-body text-center">
+                            <h3>Easy Job Search</h3>
+                            <p>Find jobs that match your skills and preferences with our advanced search filters.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" class="card-img-top" alt="Companies">
+                        <div class="card-body text-center">
+                            <h3>Top Companies</h3>
+                            <p>Connect with leading tech companies and startups in the industry.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.pexels.com/photos/3184289/pexels-photo-3184289.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" class="card-img-top" alt="Security">
+                        <div class="card-body text-center">
+                            <h3>Secure Platform</h3>
+                            <p>Your data is protected with our secure and reliable platform.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Jobs Section -->
+    <section id="popular-jobs" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Popular Jobs</h2>
+    <swiper-container
+      slides-per-view="3"
+      space-between="30"
+      navigation="true"
+      loop="true"
+      speed="600"
+      class="mySwiper"
+    >
+      <swiper-slide *ngFor="let job of data">
+        <div class="card h-100 border-0 shadow-sm">
+          <img [src]="job.photo" class="card-img-top"  alt="Job Image" />
+          <div class="card-body">
+            <h5 class="card-title">{{ job.role }}</h5>
+            <p class="card-text text-muted">{{ job.companyName }}</p>
+            <p class="card-text mb-3">Full-time</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary">{{ job.city }}</span>
+            </div>
+          </div>
+        </div>
+      </swiper-slide>
+    </swiper-container>
+  </div>
+</section>
+
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">How It Works</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0">
+                        <div class="card-body text-center">
+                            <img src="assets/images/signup-icon.png" alt="Sign Up" class="how-it-works-icon mb-3">
+                            <h3>Sign Up</h3>
+                            <p>Create your profile and showcase your skills.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0">
+                        <div class="card-body text-center">
+                            <img src="assets/images/search-icon.png" alt="Search" class="how-it-works-icon mb-3">
+                            <h3>Search Jobs</h3>
+                            <p>Find opportunities that match your expertise.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0">
+                        <div class="card-body text-center">
+                            <img src="assets/images/handshake-icon.png" alt="Get Hired" class="how-it-works-icon mb-3">
+                            <h3>Get Hired</h3>
+                            <p>Connect with employers and land your dream job.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">What Our Users Say</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <p class="card-text">"CodeGuru helped me find my dream job in just a few weeks. The platform is easy to use and the job matches are spot on!"</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://via.placeholder.com/50" class="rounded-circle me-3" alt="User">
+                                <div>
+                                    <h5 class="mb-0">John Doe</h5>
+                                    <small>Senior Developer</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <p class="card-text">"As a hiring manager, CodeGuru has been a game changer. We've found some amazing talent through this platform!"</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://via.placeholder.com/50" class="rounded-circle me-3" alt="User">
+                                <div>
+                                    <h5 class="mb-0">Jane Smith</h5>
+                                    <small>HR Manager</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <p class="card-text">"The platform's AI matching system is impressive. It helped me find opportunities I never even considered!"</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://via.placeholder.com/50" class="rounded-circle me-3" alt="User">
+                                <div>
+                                    <h5 class="mb-0">Mike Johnson</h5>
+                                    <small>Product Manager</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>

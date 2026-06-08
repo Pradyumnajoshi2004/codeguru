@@ -1,0 +1,13 @@
+button{
+    background:   #c8a21a;
+    width: 7rem;
+    padding: 0.5rem;
+    color:white;
+    border-radius: 0.5rem;
+    letter-spacing: 0.1rem;
+}
+
+button:hover{
+    color: black;
+    background-color: #f6c102;
+}

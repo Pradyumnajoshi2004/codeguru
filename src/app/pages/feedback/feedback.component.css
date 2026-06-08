@@ -1,0 +1,52 @@
+button{
+    background-color: #ebc334;
+    width: 10rem;
+    padding: 0.8rem;
+    border-radius: 0.8rem;
+}
+
+button:hover{
+    background-color: #f8c405;
+}
+
+input{
+    background-color: #f6f5f1;
+}
+
+input:hover{
+    background-color:#edbc0b7c;
+}
+
+textarea{
+    background-color: #f6f5f1;
+}
+
+textarea:hover{
+    background-color:#edbc0b7c;
+}
+
+body
+{
+  background: #4a4a4c !important;
+}
+
+.starrating > input {display: none;}
+.starrating > label:before { 
+  content: "\f005";
+  margin: 1px;
+  font-size: 3em;
+  font-family: FontAwesome;
+  display: inline-block; 
+}
+
+.starrating > label
+{
+  color: #222222; 
+}
+
+.starrating > input:checked ~ label
+{ color: #ffca08 ; }
+
+.starrating > input:hover ~ label
+{ color: #ffca08 ;  }
+

@@ -1,0 +1,22 @@
+import { Injectable } from '@angular/core';
+import { CanActivate, Router , ActivatedRouteSnapshot , RouterStateSnapshot} from '@angular/router';
+import { AuthService } from './auth.service';
+
+@Injectable({
+  providedIn: 'root'
+})
+export class AuthGuardService implements CanActivate {
+
+  constructor(private router : Router , private auth : AuthService) { }
+
+  canActivate(route: ActivatedRouteSnapshot, state: RouterStateSnapshot): boolean {
+    const isLogin = this.auth.isLogin()
+
+    if (!isLogin) {
+      this.router.navigate(['/login']); 
+      return false;
+    }
+
+    return true;
+  }
+}

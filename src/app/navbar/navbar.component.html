@@ -1,0 +1,41 @@
+<div class="container-fluid">
+  <div *ngIf="show" class="row">
+    <app-loader />
+  </div>
+</div>
+<nav class="navbar navbar-expand-lg bg-dark navbar-dark p-2">
+  <div class="container-fluid">
+
+  <img id="image" role="img"  src="/codeguru.png" alt="CodeGuru Logo">
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <div class="flex-grow-1"></div>
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item mx-3">
+          <a  class="nav-link active" aria-current="page" href="/">Home</a>
+        </li>
+        <li class="nav-item  mx-3">
+          <a  class="nav-link" href="/jobs">jobs</a>
+        </li>
+        <li class="nav-item  mx-3">
+          <a *ngIf="isAuth" class="nav-link" href="/postjob">postjob</a>
+        </li>
+        <li class="nav-item  mx-3">
+          <a *ngIf="isAuth"  class="nav-link" href="/feedback">Feedback</a>
+        </li>
+        <li class="nav-item  mx-3">
+          <a *ngIf="!isAuth" class="nav-link" href="/login">Login</a>
+        </li>
+        <li class="nav-item  mx-3">
+          <a *ngIf="!isAuth" class="nav-link" href="/register">Register</a>
+        </li>
+        <li class="nav-item  mx-3">
+          <button *ngIf="isAuth" type="submit" class="btn btn-danger" (click)="handleLogout()">Logout</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,44 @@
+.footer {
+    position: relative;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 5rem;
+    background: linear-gradient(135deg, #222 0%, #333 100%);
+    padding: 0.5rem 1rem;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.8rem;
+}
+
+.footer h5,
+.footer p {
+    margin: 0;
+    font-size: 1rem;
+    color: #fff;
+}
+
+.footer a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    margin-left: 10rem;
+}
+
+.footer a:hover {
+    color: #FFD700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+
+    .footer a {
+        margin: 0.5rem 0;
+    }
+}

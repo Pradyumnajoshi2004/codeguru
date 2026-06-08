@@ -1,0 +1,11 @@
+
+.nav-link{
+    transition: 0.5s ease-in;
+}
+.nav-link:hover{
+    color: #e3e014 ;
+}
+
+.navbar img{
+    width: 10rem;
+}

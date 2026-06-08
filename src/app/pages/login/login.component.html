@@ -1,0 +1,30 @@
+<div id="login" class="container-fluid">
+    <div *ngIf="show">
+        <app-loader />
+    </div>
+    <div  class="container justify-content-center my-5">
+        <div *ngIf="!show" class="row my-5 shadow-lg p-3">
+        <div class="col-lg-8 p-3">
+            <div class="text-center">
+                <h3>Login</h3>
+                <p>Please enter your login and password!</p>
+            </div>
+            <form (submit)="handleSubmit()">
+                <input [(ngModel)]="loginObj.email" name="email" type="text" class="form-control my-3"
+                    placeholder="Enter Your Email">
+                <input [(ngModel)]="loginObj.password" name="password" type="password" class="form-control my-3"
+                    placeholder="Enter Your Password">
+                <div class="d-flex justify-content-center ">
+                    <button value="submit" class="btn w-25">Login</button>
+                </div>
+            </form>
+        </div>
+        <div class="col-lg-4 p-2 border-start border-warning d-flex flex-column  align-items-center">
+                <p>Not Registered Yet ? Register Here</p>
+                <div>
+                    <button (click)="ToRegister()" id="btn-register" class="btn">Register</button>
+                </div>
+        </div>
+    </div>
+    </div>
+</div>

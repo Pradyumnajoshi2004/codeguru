@@ -1,0 +1,39 @@
+<div id="login" class="container-fluid">
+    <div *ngIf="show">
+        <app-loader />
+    </div>
+    <div class="container my-5 justify-content-center ">
+        <div *ngIf="!show" class="row shadow-lg ">
+        <div class="col-lg-8 p-3">
+            <div class="text-center">
+                <h3>Register</h3>
+                <p>Please enter your details!</p>
+            </div>
+            <form (submit)="handleSubmit()">
+                <input name="name" [(ngModel)]="registerObj.name" type="text" class="form-control my-3" placeholder="Enter Your Name">
+                <input name="email" [(ngModel)]="registerObj.email" type="text" class="form-control my-3" placeholder="Enter Your Email">
+                <input name="mobNo" [(ngModel)]="registerObj.mobNo" type="text" class="form-control my-3" placeholder="Enter Your Contact Number">
+                <input [(ngModel)]="registerObj.password" name="password" type="password" class="form-control my-3" placeholder="Enter Your Password">
+                <div class="d-flex flex-column justify-content-center ">
+                <select class="form-control my-3" [(ngModel)]="registerObj.isPlaced" name="isPlaced">
+                            <option value="">Select The Value</option>
+                            <option class="form-control my-3"  value="true">Yes</option>
+                            <option class="form-control my-3"  value="false">No</option>
+                </select>
+                <div class="d-flex justify-content-center align-items-center">
+                        <button value="submit" class="btn">Register</button>
+                </div>
+                </div>
+            </form>
+        </div>
+        <div class="col-lg-4 p-2 border-start border-warning d-flex flex-column  align-items-center">
+                <p>Already User ? Login Here</p>
+                <div>
+                    <button (click)="toLogin()" id="btn-register" class="btn">Login</button>
+                </div>
+        </div>
+    </div>
+    </div>
+</div>
+
+
